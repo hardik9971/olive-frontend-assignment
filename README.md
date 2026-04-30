@@ -132,5 +132,3 @@ npm start
 MIT — Feel free to use as a template or portfolio piece.
 
 ---
-
-> Built by a senior frontend engineer as a production-quality UI challenge.
